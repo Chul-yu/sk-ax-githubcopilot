@@ -1,8 +1,8 @@
 ---
-description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 60분 실습입니다.
+description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 실습입니다.
 ---
 
-# Github-Copilot Lab 가이드 · 60분
+# Github-Copilot Lab 가이드
 
 > **같은 아이디어, 두 가지 빌드. 내 일에 맞는 Copilot 활용법을 찾아보세요.**
 
@@ -39,7 +39,7 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 | [05 · 확인과 비교](05-verify.md) | 브라우저: 기능 확인 → Terminal: `hol compare` | 두 앱의 항목과 점수를 비교하고 본 실습을 마친다 |
 | [06 · 모델 바꿔 보기 (선택)](06-standard-change.md) | 시간이 남을 때만 모델을 바꿔 Run B 재실행 | 같은 팀 하네스에서 두 Run B의 결과를 비교한다 |
 
-실습은 약 60분을 목표로 하지만, 각 단계는 시간 대신 위 확인 포인트를 기준으로 넘어갑니다.
+실습은 시간 대신 위 확인 포인트를 기준으로 다음 단계로 넘어갑니다.
 
 **처음이라면 [Lab 00 · 준비](00-setup.md)부터 시작하세요.** 화면과 실측 비교는 [Lab 05](05-verify.md)에서 확인합니다.
 

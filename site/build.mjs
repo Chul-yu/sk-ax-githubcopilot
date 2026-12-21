@@ -161,7 +161,7 @@ function layout({ page, title, html, headings, index }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)} · ${LAB_NAME}</title>
-<meta name="description" content="GitHub Copilot으로 팀 개발 표준을 적용하고, 작업에 맞는 모델과 추론 강도를 선택해 결과·시간·사용량을 검증하는 60분 실습 워크숍">
+<meta name="description" content="GitHub Copilot으로 팀 개발 표준을 적용하고, 작업에 맞는 모델과 추론 강도를 선택해 결과·시간·사용량을 검증하는 실습 워크숍">
 <link rel="stylesheet" href="assets/site.css?v=${ASSET_VERSION}">
 <script>document.documentElement.dataset.theme = localStorage.getItem('hol-theme') || '';</script>
 </head>
@@ -170,7 +170,7 @@ function layout({ page, title, html, headings, index }) {
 <header class="top">
   <div class="top__brand">
     <span class="top__logo" aria-hidden="true">C</span>
-    <div><p class="top__org">${LAB_NAME} · 60분</p><p class="top__title">Copilot Harness Hands-on</p></div>
+    <div><p class="top__org">${LAB_NAME}</p><p class="top__title">Copilot Harness Hands-on</p></div>
   </div>
   <div class="timer" role="group" aria-label="실습 경과 시간">
     <span class="timer__clock" aria-live="off">00:00</span>

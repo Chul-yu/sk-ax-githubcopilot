@@ -1,14 +1,14 @@
 ---
-description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 60분 실습입니다.
+description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 실습입니다.
 ---
 
-# Github-Copilot Lab: Team Harness 60분
+# Github-Copilot Lab: Team Harness
 
 [![CI](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml)
 
 > **같은 아이디어, 두 가지 빌드. 내 일에 맞는 Copilot 활용법을 찾아보세요.**
 
-이 60분 실습에서는 같은 요청과 CSV로 **Agent Control Tower**를 두 번 만듭니다. Run A는
+이 실습에서는 같은 요청과 CSV로 **Agent Control Tower**를 두 번 만듭니다. Run A는
 **GPT-6.1 Terra/Medium**에 구현 방식을 맡겨 아이디어를 탐색합니다. Run B는 **Copilot Fusion/High**와
 **Spec Kit**으로 원하는 결과를 명세와 계획으로 구체화하고, **Team Plugin**의 공통 규칙·시작 코드·자동 검사를
 활용해 구현합니다.
@@ -17,7 +17,7 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 원하는 결과를 팀과 공유해야 할 때, **Copilot에 어디까지 맡기고 무엇을 미리 정하면 좋을지** 판단하는 기준을
 가져갈 수 있습니다.
 
-**▶ [참가자용 Lab 가이드](https://daeungo1.github.io/github-copilot-lab-guide/)**
+## [참가자용 Lab 가이드](https://daeungo1.github.io/github-copilot-lab-guide/)
 
 브라우저에서 타이머, 진행 체크, 명령 복사 기능을 바로 사용할 수 있습니다. 가이드는 공개되지만
 실습 저장소와 Codespace에는 별도 접근 권한이 필요합니다. [저장소 내 Markdown 가이드](labs/README.md)도 있습니다.

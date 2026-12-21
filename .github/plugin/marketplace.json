@@ -4,7 +4,7 @@
     "name": "daeungo1"
   },
   "metadata": {
-    "description": "GHCP Ignite Lab: Contoso 팀이 승인한 GitHub Copilot Team Plugin 카탈로그",
+    "description": "Github-Copilot Lab: Contoso 팀이 승인한 GitHub Copilot Team Plugin 카탈로그",
     "version": "1.0.0"
   },
   "plugins": [

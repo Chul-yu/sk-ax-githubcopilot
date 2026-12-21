@@ -12,7 +12,8 @@ description: Run B에서 Copilot Fusion High와 Team Plugin을 준비합니다.
 남아 있으면 팀 starter와 충돌하므로 `hol init`을 실행하기 전에 보관합니다.
 
 **입력할 곳: Terminal · `workspace`.** 아래 명령을 한 줄씩 실행합니다. 앞 명령이 성공한 뒤 다음 줄로 넘어갑니다.
-진행자가 행사용 배포처를 안내했다면 첫 줄의 저장소 주소만 바꿉니다.
+아래 주소는 실습 저장소와 별도로 운영하는 기존 공개 플러그인 배포처입니다.
+진행자가 별도 배포처를 안내한 경우에만 첫 줄의 주소를 바꿉니다.
 
 ```bash
 copilot plugin marketplace add daeungo1/msft-ghcp-ignite-lab

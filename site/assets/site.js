@@ -1,4 +1,4 @@
-// GHCP Ignite Lab guide: progress checks, 60-minute timer, copy buttons, theme. No dependencies.
+// Github-Copilot Lab guide: progress checks, 60-minute timer, copy buttons, theme. No dependencies.
 (() => {
   const page = document.body.dataset.page;
   const store = {

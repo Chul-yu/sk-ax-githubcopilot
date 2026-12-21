@@ -1,5 +1,5 @@
 {
-  "name": "ghcp-ignite-lab-site",
+  "name": "github-copilot-lab-site",
   "private": true,
   "version": "1.0.0",
   "description": "Static lab guide for GitHub Pages, built from labs/ and docs/",

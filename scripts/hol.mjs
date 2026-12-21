@@ -2,7 +2,7 @@
 // Copyright (c) Microsoft Corporation.
 // SPDX-License-Identifier: MIT
 //
-// hol: GHCP Ignite Lab helper. Run `hol help` for commands.
+// hol: Github-Copilot Lab helper. Run `hol help` for commands.
 
 import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync } from 'node:fs';
@@ -621,7 +621,7 @@ function checkpoint(stage) {
 }
 
 function help() {
-  console.log(`hol — GHCP Ignite Lab helper
+  console.log(`hol — Github-Copilot Lab helper
 
   hol doctor              실습 환경 점검
   hol setup               workspace 준비 (data/, git)

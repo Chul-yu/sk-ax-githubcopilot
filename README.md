@@ -2,9 +2,9 @@
 description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 60분 실습입니다.
 ---
 
-# GHCP Ignite Lab — Team Harness 60분
+# Github-Copilot Lab: Team Harness 60분
 
-[![CI](https://github.com/daeungo1/msft-ghcp-ignite-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/daeungo1/msft-ghcp-ignite-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml)
 
 > **같은 아이디어, 두 가지 빌드. 내 일에 맞는 Copilot 활용법을 찾아보세요.**
 
@@ -17,7 +17,10 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 원하는 결과를 팀과 공유해야 할 때, **Copilot에 어디까지 맡기고 무엇을 미리 정하면 좋을지** 판단하는 기준을
 가져갈 수 있습니다.
 
-**▶ 참가자용 Lab guide: <https://daeungo1.github.io/msft-ghcp-ignite-lab/>** (타이머, 진행 체크, 명령 복사)
+**▶ [참가자용 Lab 가이드](labs/README.md)**
+
+타이머와 명령 복사 기능이 있는 HTML 가이드는 [Lab guide site 워크플로](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/pages.yml)의
+`github-copilot-lab-guide` 산출물을 받아 압축을 푼 뒤 `index.html`을 엽니다. 저장소 접근 권한이 필요합니다.
 
 ![같은 한 줄 요청과 data/로 Run A는 실행마다 stack과 화면이 제각각이고, Run B는 팀 공통 Spec을 바닥으로 깔고 시작한다](docs/images/ab-experiment.svg)
 
@@ -86,7 +89,7 @@ Model만 바꾼 실측(같은 기능 4/4를 약 1/10 비용)은 [model compariso
 ## 시작하기
 
 1. GitHub에 로그인합니다 (Copilot license 필요).
-2. [Lab guide 사이트](https://daeungo1.github.io/msft-ghcp-ignite-lab/)를 열고 [Lab 00 · 준비](labs/00-setup.md)의 행사용 Codespace 안내부터 따라 합니다. 같은 내용이 [labs/](labs/README.md)에도 있습니다.
+2. [Lab 00 · 준비](labs/00-setup.md)의 행사용 Codespace 안내부터 따라 합니다.
 
 **입력 위치를 먼저 확인하세요.** 코드 생성을 부탁하는 문장과 `/speckit-*`는 **Copilot Chat**에,
 `hol`, `cd`, `npm` 명령은 Codespace의 **Terminal**에 넣습니다. **Ports**에서는 앱을 브라우저로 엽니다.

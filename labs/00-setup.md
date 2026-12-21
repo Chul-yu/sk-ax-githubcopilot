@@ -9,7 +9,7 @@ description: Codespace에서 작업 폴더, Copilot 모델과 실습 도구를 �
 ### 1. Codespace 열기
 
 1. **실습 시작 10분 전**, Copilot을 사용할 수 있는 GitHub 계정으로 로그인하고 진행자 안내에 따라
-   [행사용 저장소에서 새 Codespace](https://codespaces.new/CL-Labs-04/Ignite-Lab-github-copilot?quickstart=1)를 만듭니다.
+   [행사용 저장소에서 새 Codespace](https://codespaces.new/daeungo1/sk-ax-githubcopilot?quickstart=1)를 만듭니다.
    이전 실습에서 쓰던 Codespace는 사용하지 않습니다. 처음에 폴더 신뢰 확인 창이 뜨면
    진행자가 안내한 행사용 저장소가 맞는지 확인한 뒤 **Trust Folder & Continue**를 누릅니다.
 

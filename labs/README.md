@@ -2,7 +2,7 @@
 description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로 구현하고, 내 작업과 팀에 맞는 AI 개발 방식을 찾는 60분 실습입니다.
 ---
 
-# Lab guide — 60분
+# Github-Copilot Lab 가이드 · 60분
 
 > **같은 아이디어, 두 가지 빌드. 내 일에 맞는 Copilot 활용법을 찾아보세요.**
 
@@ -69,4 +69,4 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 * `data/`의 CSV는 원천 데이터입니다. 고치지 않습니다. 설명은 `data/README.md`에 있습니다.
 * 목표 시간이 지나도 생성은 계속합니다. 체크포인트는 관람 모드용이며 자체 생성 실측과 구분합니다.
 * Copilot CLI가 편하면 각 Lab의 **CLI로 진행할 때** 상자를 따릅니다. 결과는 같습니다.
-* 웹으로 따라가려면 [Lab guide site](https://daeungo1.github.io/msft-ghcp-ignite-lab/)를 엽니다. 진행 체크와 타이머가 있습니다.
+* 스크린샷은 리허설 예시입니다. 저장소 이름이 다르게 보이면 [Lab 00](00-setup.md)의 저장소 주소를 따릅니다.

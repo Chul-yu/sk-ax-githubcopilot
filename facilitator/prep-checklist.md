@@ -68,5 +68,6 @@ code workspace
 - [ ] Run A 캡처 모음과 Run B 캡처 모음 준비
 - [ ] Lab 02에서 안내할 marketplace에서 `copilot plugin install` 확인
 - [ ] 화면 공유용 `hol compare` 결과 준비
-- [ ] 참가자에게 저장소 접근 권한을 부여하고 [Lab 가이드](../labs/README.md) 링크를 채팅에 고정
+- [ ] 참가자에게 저장소 접근 권한을 부여하고 [공개 Lab 가이드](https://daeungo1.github.io/github-copilot-lab-guide/)와
+  실습 저장소 또는 Codespace 링크를 채팅에 고정
 - [ ] `hol doctor`의 Spec Kit version이 1.4.0 이상인지 확인 (오래된 specify는 팀 preset을 조용히 건너뜀)

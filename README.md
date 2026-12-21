@@ -17,10 +17,10 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 원하는 결과를 팀과 공유해야 할 때, **Copilot에 어디까지 맡기고 무엇을 미리 정하면 좋을지** 판단하는 기준을
 가져갈 수 있습니다.
 
-**▶ [참가자용 Lab 가이드](labs/README.md)**
+**▶ [참가자용 Lab 가이드](https://daeungo1.github.io/github-copilot-lab-guide/)**
 
-타이머와 명령 복사 기능이 있는 HTML 가이드는 [Lab guide site 워크플로](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/pages.yml)의
-`github-copilot-lab-guide` 산출물을 받아 압축을 푼 뒤 `index.html`을 엽니다. 저장소 접근 권한이 필요합니다.
+브라우저에서 타이머, 진행 체크, 명령 복사 기능을 바로 사용할 수 있습니다. 가이드는 공개되지만
+실습 저장소와 Codespace에는 별도 접근 권한이 필요합니다. [저장소 내 Markdown 가이드](labs/README.md)도 있습니다.
 
 ![같은 한 줄 요청과 data/로 Run A는 실행마다 stack과 화면이 제각각이고, Run B는 팀 공통 Spec을 바닥으로 깔고 시작한다](docs/images/ab-experiment.svg)
 

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "team-web-standards",
+  "version": "1.0.0",
+  "description": "Contoso team harness for Spec Kit: team constitution preset, React + FastAPI golden path, UI kit, 12-point Team Check, reviewer agent, and guardrail hooks",
+  "author": {
+    "name": "Contoso Web Platform Team (sample)",
+    "url": "https://github.com/daeungo1/msft-ghcp-ignite-lab"
+  },
+  "homepage": "https://github.com/daeungo1/msft-ghcp-ignite-lab",
+  "repository": "https://github.com/daeungo1/msft-ghcp-ignite-lab",
+  "license": "MIT",
+  "keywords": [
+    "team-standard",
+    "spec-kit",
+    "golden-path",
+    "react",
+    "fastapi",
+    "governance",
+    "guardrails"
+  ]
+}

@@ -1,0 +1,21 @@
+agent_id,agent_name,department,model,model_tier,requests,errors,cost_usd,prev_cost_usd,budget_usd,change_date,change_note
+agt-01,코드 리뷰 도우미,제품 개발,Claude Opus 5.5,premium,18400,92,712.40,655.10,900.00,,
+agt-02,스펙 작성 도우미,제품 개발,GPT-6.1 Sol,premium,9800,49,672.30,610.80,800.00,,
+agt-03,코드 마이그레이션 agent,제품 개발,MAI Code 2,economy,21500,172,344.20,601.30,700.00,2026-11-12,GPT-6.1 Sol에서 MAI Code 2로 전환
+agt-04,테스트 생성기,제품 개발,MAI Code 2,economy,26300,263,288.60,270.40,400.00,,
+agt-05,견적서 초안 작성기,영업,Claude Opus 5.5,premium,14900,75,1136.20,438.50,800.00,2026-11-09,견적 자동화 batch 배포
+agt-06,미팅 요약 봇,영업,Copilot Fusion,standard,7200,58,196.40,181.20,300.00,,
+agt-07,CRM 정리 봇,영업,MAI Code 2,economy,5100,31,74.80,70.10,150.00,,
+agt-08,고객 응대 봇,고객 지원,Copilot Fusion,standard,38600,1312,845.70,802.30,1100.00,2026-11-24,Copilot Fusion gateway 장애
+agt-09,환불 처리 agent,고객 지원,MAI Code 2,economy,12400,112,152.30,149.80,250.00,,
+agt-10,FAQ 갱신 봇,고객 지원,MAI Code 2,economy,3900,27,41.20,44.60,100.00,,
+agt-11,인프라 변경 agent,플랫폼 엔지니어링,GPT-6.1 Sol,premium,11200,101,465.30,402.70,500.00,,
+agt-12,장애 분석 agent,플랫폼 엔지니어링,Claude Opus 5.5,premium,6800,34,538.90,512.40,750.00,,
+agt-13,로그 요약 봇,플랫폼 엔지니어링,MAI Code 2,economy,19700,177,205.10,198.90,300.00,,
+agt-14,릴리스 노트 작성기,플랫폼 엔지니어링,Copilot Fusion,standard,2600,18,58.40,61.20,120.00,,
+agt-15,캠페인 문구 생성기,마케팅,GPT-6.1 Sol,premium,8300,66,512.70,478.30,700.00,,
+agt-16,뉴스레터 편집 agent,마케팅,Copilot Fusion,standard,4100,29,118.60,112.50,200.00,,
+agt-17,이미지 설명 생성기,마케팅,MAI Code 2,economy,9600,86,98.30,95.10,150.00,,
+agt-18,예산 시뮬레이터,재무,Claude Opus 5.5,premium,3200,13,301.50,288.80,450.00,,
+agt-19,정산 검증 agent,재무,MAI Code 2,economy,6700,47,82.40,79.90,150.00,,
+agt-20,보고서 초안 작성기,재무,Copilot Fusion,standard,2900,23,96.10,101.70,180.00,2026-11-18,보고서 template 개편

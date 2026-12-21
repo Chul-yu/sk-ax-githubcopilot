@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+  <title id="title">Codespaces 실측: Run A와 Run B</title>
+  <desc id="desc">Run A: GPT-6.1 Terra High, 개발 표준 준수 1/12, 16.51 AI credits, 4분 16초. Run B: Copilot Fusion High와 Team Plugin, 개발 표준 준수 12/12, 8.95 AI credits, 6분 49초. 2026-12-10 실측 1회.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#415374" stroke-opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="470" rx="18" fill="#111d32"/>
+  <rect width="1120" height="470" rx="18" fill="url(#grid)"/>
+  <g font-family="system-ui, Malgun Gothic, sans-serif" fill="#f1f5f9">
+    <text x="34" y="42" font-size="15" fill="#93b9e4">CODESPACES REHEARSAL · 동일한 한 줄 요청 + 원본 CSV</text>
+    <text x="34" y="86" font-size="31" font-weight="700">Run A / B 실제 실행 비교</text>
+    <rect x="298" y="112" width="372" height="63" rx="9" fill="#263956"/>
+    <rect x="690" y="112" width="396" height="63" rx="9" fill="#173d37"/>
+    <text x="316" y="138" font-size="19" font-weight="700">Run A · 팀 하네스 없음</text>
+    <text x="316" y="160" font-size="14" fill="#d2e1f3">GPT-6.1 Terra / High</text>
+    <text x="708" y="138" font-size="19" font-weight="700">Run B · Spec Kit + Team Plugin</text>
+    <text x="708" y="160" font-size="14" fill="#a8ecda">Copilot Fusion (Auto) / High</text>
+    <g font-size="18" font-weight="700">
+      <text x="34" y="223">개발 표준 준수</text>
+      <text x="34" y="296">AI credits</text>
+      <text x="34" y="369">Copilot 실행 시간</text>
+      <text x="576" y="223">1/12</text><text x="968" y="223">12/12</text>
+      <text x="576" y="296">16.51</text><text x="968" y="296">8.95</text>
+      <text x="576" y="369">4:16</text><text x="968" y="369">6:49</text>
+    </g>
+    <g fill="#344760">
+      <rect x="316" y="208" width="240" height="15" rx="5"/><rect x="708" y="208" width="240" height="15" rx="5"/>
+      <rect x="316" y="281" width="240" height="15" rx="5"/><rect x="708" y="281" width="240" height="15" rx="5"/>
+      <rect x="316" y="354" width="240" height="15" rx="5"/><rect x="708" y="354" width="240" height="15" rx="5"/>
+    </g>
+    <g fill="#9db8ee">
+      <rect x="316" y="208" width="20" height="15" rx="5"/>
+      <rect x="316" y="281" width="240" height="15" rx="5"/>
+      <rect x="316" y="354" width="150" height="15" rx="5"/>
+    </g>
+    <g fill="#6ed7b8">
+      <rect x="708" y="208" width="240" height="15" rx="5"/>
+      <rect x="708" y="281" width="130" height="15" rx="5"/>
+      <rect x="708" y="354" width="240" height="15" rx="5"/>
+    </g>
+    <path d="M34 405h1052" stroke="#526989"/>
+    <text x="34" y="436" font-size="15" fill="#cfdbeb">2026-12-10 · 각 1회 · 설치 및 별도 검증 제외 · 점수는 팀 개발 표준 12개 중 통과한 수</text>
+  </g>
+</svg>

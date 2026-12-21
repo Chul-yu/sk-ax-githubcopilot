@@ -1,0 +1,193 @@
+/*
+ * team-web-standards 1.0.0 — Contoso design tokens (Contoso Blueprint)
+ * Owner: Contoso Design System team. Do not edit in application repositories.
+ * Request changes through a pull request to the team-web-standards plugin.
+ */
+:root {
+  color-scheme: light dark;
+
+  /* Brand and surfaces */
+  --ct-color-brand: #2f3fb8;
+  --ct-color-brand-strong: #1f2a87;
+  --ct-color-brand-soft: #e8eafc;
+  --ct-color-accent: #0f7d6e;
+  --ct-color-accent-soft: #e3f5f2;
+  --ct-color-header-bg: var(--ct-color-brand);
+  --ct-color-header-text: #ffffff;
+  --ct-color-bg: #f3f4f8;
+  --ct-color-surface: #ffffff;
+  --ct-color-surface-sunken: #eceef5;
+  --ct-color-surface-raised: #ffffff;
+  --ct-color-border: #dadde7;
+  --ct-color-border-strong: #b7bccd;
+  --ct-color-text: #1b1f2a;
+  --ct-color-text-muted: #545b6e;
+  --ct-color-text-inverse: #ffffff;
+  --ct-color-focus: #f5a524;
+  --ct-color-grid: rgb(47 63 184 / 7%);
+
+  /* Feedback (forms, status messages) */
+  --ct-color-danger: #b42318;
+  --ct-color-danger-soft: #fdecea;
+  --ct-color-success: #127a3e;
+  --ct-color-success-soft: #e7f6ec;
+  --ct-color-warning: #8a5300;
+  --ct-color-warning-soft: #fff3df;
+  --ct-color-info: #1d5bbf;
+  --ct-color-info-soft: #e6effc;
+
+  /* Severity (thresholds, monitors). Always pair with an icon or a word. */
+  --ct-color-ok: #17804a;
+  --ct-color-ok-soft: #e5f5eb;
+  --ct-color-warn: #a65a00;
+  --ct-color-warn-soft: #fff0d9;
+  --ct-color-alert: #c4291c;
+  --ct-color-alert-soft: #fde7e4;
+  --ct-color-nodata: #7a8194;
+
+  /* Categorical series: one color per series, same order on every chart */
+  --ct-color-cat-1: #4053d6;
+  --ct-color-cat-2: #0b8a7d;
+  --ct-color-cat-3: #d66a00;
+  --ct-color-cat-4: #9b3fb0;
+  --ct-color-cat-5: #2f86d1;
+  --ct-color-cat-6: #a88400;
+  --ct-color-cat-7: #c2416b;
+  --ct-color-cat-8: #6b7385;
+
+  /* Charts */
+  --ct-color-chart-grid: #e6e8f0;
+  --ct-color-chart-axis: #6b7285;
+  --ct-color-chart-crosshair: #1b1f2a;
+
+  /* Typography */
+  --ct-font-family: "Segoe UI", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --ct-font-mono: "Cascadia Code", "JetBrains Mono", "D2Coding", Consolas, ui-monospace, monospace;
+  --ct-font-size-2xs: 0.6875rem;
+  --ct-font-size-xs: 0.75rem;
+  --ct-font-size-sm: 0.875rem;
+  --ct-font-size-md: 1rem;
+  --ct-font-size-lg: 1.25rem;
+  --ct-font-size-xl: 1.5rem;
+  --ct-font-size-2xl: 2rem;
+  --ct-font-size-figure: 1.875rem;
+  --ct-font-weight-regular: 400;
+  --ct-font-weight-bold: 600;
+  --ct-line-height: 1.6;
+  --ct-line-height-tight: 1.2;
+  --ct-letter-spacing-kicker: 0.12em;
+
+  /* Space, shape, elevation */
+  --ct-space-1: 4px;
+  --ct-space-2: 8px;
+  --ct-space-3: 12px;
+  --ct-space-4: 16px;
+  --ct-space-5: 24px;
+  --ct-space-6: 32px;
+  --ct-space-7: 48px;
+
+  --ct-radius-xs: 4px;
+  --ct-radius-sm: 6px;
+  --ct-radius-md: 12px;
+  --ct-radius-pill: 999px;
+  --ct-shadow-card: 0 1px 2px rgb(16 24 40 / 6%), 0 4px 12px rgb(16 24 40 / 6%);
+  --ct-shadow-widget: 0 1px 2px rgb(16 24 40 / 5%);
+  --ct-shadow-raised: 0 8px 24px rgb(16 24 40 / 14%);
+  --ct-focus-ring: 0 0 0 3px var(--ct-color-focus);
+
+  /* Motion */
+  --ct-duration-fast: 120ms;
+  --ct-duration-base: 200ms;
+  --ct-duration-slow: 360ms;
+  --ct-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ct-ease-emphasized: cubic-bezier(0.05, 0.7, 0.1, 1);
+
+  /* Blueprint drawing (team-design T9): navy paper in both themes */
+  --ct-bp-paper: #18267f;
+  --ct-bp-paper-edge: #101a5e;
+  --ct-bp-line: rgb(255 255 255 / 7%);
+  --ct-bp-line-strong: rgb(255 255 255 / 16%);
+  --ct-bp-ink: #eef2ff;
+  --ct-bp-ink-muted: #a9b5ec;
+  --ct-bp-accent: #7fe3d4;
+  --ct-bp-label: #0b1240;
+  --ct-bp-hatch: rgb(16 26 94 / 55%);
+  --ct-bp-cat-1: #8f9cff;
+  --ct-bp-cat-2: #3fcfbd;
+  --ct-bp-cat-3: #ffa94d;
+  --ct-bp-cat-4: #d38cf0;
+  --ct-bp-cat-5: #6cb8ff;
+  --ct-bp-cat-6: #e6c34a;
+  --ct-bp-cat-7: #ff8fb0;
+  --ct-bp-cat-8: #a3aabb;
+  --ct-bp-ok: #5fd394;
+  --ct-bp-warn: #f6b55a;
+  --ct-bp-alert: #ff8a7a;
+  --ct-bp-nodata: #8b93a7;
+
+  /* Layout */
+  --ct-grid-size: 24px;
+  --ct-content-width: 1120px;
+  --ct-content-width-wide: 1600px;
+  --ct-aside-width: 360px;
+  --ct-widget-gap: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ct-color-brand-strong: #c3ccff;
+    --ct-color-brand-soft: #1d2450;
+    --ct-color-accent: #4fd1bd;
+    --ct-color-accent-soft: #0f2f2a;
+    --ct-color-header-bg: #161c3d;
+    --ct-color-header-text: #eef0ff;
+    --ct-color-bg: #0b0f17;
+    --ct-color-surface: #131926;
+    --ct-color-surface-sunken: #0f141e;
+    --ct-color-surface-raised: #1b2233;
+    --ct-color-border: #283146;
+    --ct-color-border-strong: #3d4860;
+    --ct-color-text: #e7eaf3;
+    --ct-color-text-muted: #a5adbf;
+    --ct-color-text-inverse: #0c1018;
+    --ct-color-focus: #ffcc66;
+    --ct-color-grid: rgb(139 156 255 / 8%);
+
+    --ct-color-danger: #ff8f80;
+    --ct-color-danger-soft: #3b1714;
+    --ct-color-success: #63d496;
+    --ct-color-success-soft: #10301e;
+    --ct-color-warning: #f4c26b;
+    --ct-color-warning-soft: #33260c;
+    --ct-color-info: #85b4ff;
+    --ct-color-info-soft: #13243f;
+
+    --ct-color-ok: #5fd394;
+    --ct-color-ok-soft: #0f2c1d;
+    --ct-color-warn: #f6b55a;
+    --ct-color-warn-soft: #35260b;
+    --ct-color-alert: #ff8a7a;
+    --ct-color-alert-soft: #3d1614;
+    --ct-color-nodata: #8b93a7;
+
+    --ct-color-cat-1: #8f9cff;
+    --ct-color-cat-2: #3fcfbd;
+    --ct-color-cat-3: #ffa94d;
+    --ct-color-cat-4: #d38cf0;
+    --ct-color-cat-5: #6cb8ff;
+    --ct-color-cat-6: #e6c34a;
+    --ct-color-cat-7: #ff8fb0;
+    --ct-color-cat-8: #a3aabb;
+
+    --ct-color-chart-grid: #232b3d;
+    --ct-color-chart-axis: #98a1b5;
+    --ct-color-chart-crosshair: #e7eaf3;
+
+    --ct-shadow-card: 0 1px 2px rgb(0 0 0 / 40%), 0 4px 12px rgb(0 0 0 / 30%);
+    --ct-shadow-widget: 0 1px 2px rgb(0 0 0 / 35%);
+    --ct-shadow-raised: 0 8px 24px rgb(0 0 0 / 50%);
+
+    --ct-bp-paper: #0f1745;
+    --ct-bp-paper-edge: #0a1033;
+  }
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="title desc" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title id="title">절차는 Spec Kit, 표준은 Team Plugin</title>
+  <desc id="desc">왼쪽에서 오른쪽으로 constitution, specify, plan, tasks, implement를 거쳐 Team Check로 검증한다. 각 단계 아래에 Team Plugin의 지원을 표시하고, 안내·강제·조직 3단 통제를 별도로 보여 준다.</desc>
+  <defs>
+    <marker id="step-arrow" viewBox="0 0 6 8" refX="5" refY="4" markerWidth="6" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l4 3-4 3" fill="none" stroke="#2f3fb8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="470" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1b1f2a">Spec Kit · 무엇을 만들지</text>
+  <g font-size="14" font-weight="600" fill="#1b1f2a" text-anchor="middle">
+    <rect x="24" y="48" width="140" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="94" y="75">constitution</text>
+    <rect x="180" y="48" width="140" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="250" y="75">specify</text>
+    <rect x="336" y="48" width="140" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="406" y="75">plan</text>
+    <rect x="492" y="48" width="140" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="562" y="75">tasks</text>
+    <rect x="648" y="48" width="140" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="718" y="75">implement</text>
+    <rect x="804" y="48" width="132" height="44" rx="10" fill="#f4f5fa" stroke="#d9dce6"/>
+    <text x="870" y="75">check</text>
+  </g>
+  <g fill="none" stroke="#2f3fb8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#step-arrow)">
+    <path d="M167 70h10"/>
+    <path d="M323 70h10"/>
+    <path d="M479 70h10"/>
+    <path d="M635 70h10"/>
+    <path d="M791 70h10"/>
+  </g>
+
+  <text x="24" y="130" font-size="15" font-weight="600" fill="#1b1f2a">Team Plugin · 어떻게 만들지</text>
+  <g font-size="12" fill="#1b1f2a">
+    <rect x="24" y="144" width="140" height="92" rx="10" fill="#e8eafc" stroke="#2f3fb8"/>
+    <text x="36" y="168">preset이</text>
+    <text x="36" y="188">팀 constitution</text>
+    <text x="36" y="208">원칙 5개 배치</text>
+
+    <rect x="180" y="144" width="140" height="92" rx="10" fill="#e8eafc" stroke="#2f3fb8"/>
+    <text x="192" y="168">constitution:</text>
+    <text x="192" y="188">기술 선택은</text>
+    <text x="192" y="208">plan에서만</text>
+
+    <rect x="336" y="144" width="140" height="92" rx="10" fill="#e8eafc" stroke="#2f3fb8"/>
+    <text x="348" y="168">plan template에</text>
+    <text x="348" y="188">Team Profile stack</text>
+    <text x="348" y="208">+ team-starter</text>
+
+    <rect x="492" y="144" width="140" height="92" rx="10" fill="#e8eafc" stroke="#2f3fb8"/>
+    <text x="504" y="168">tasks template</text>
+    <text x="504" y="188">T001 golden path</text>
+    <text x="504" y="208">끝은 /team-check</text>
+
+    <rect x="648" y="144" width="140" height="92" rx="10" fill="#e3f5f2" stroke="#0f7d6e"/>
+    <text x="660" y="168">team-starter · team-ui</text>
+    <text x="660" y="188">team-design · hook 2종</text>
+    <text x="660" y="208">instructions</text>
+
+    <rect x="804" y="144" width="132" height="92" rx="10" fill="#e3f5f2" stroke="#0f7d6e"/>
+    <text x="816" y="168">check.mjs</text>
+    <text x="816" y="188">12항목 점수</text>
+    <text x="816" y="208">CI에서도 동일</text>
+  </g>
+
+  <g font-size="12" fill="#545b6e" text-anchor="middle">
+    <text x="94" y="256">파일 배치</text>
+    <text x="250" y="256">안내</text>
+    <text x="406" y="256">안내 template</text>
+    <text x="562" y="256">template</text>
+    <text x="718" y="256">안내 + 강제</text>
+    <text x="870" y="256">강제</text>
+  </g>
+
+  <text x="24" y="300" font-size="15" font-weight="600" fill="#1b1f2a">3단 통제</text>
+  <rect x="24" y="314" width="290" height="132" rx="12" fill="#f4f5fa" stroke="#d9dce6"/>
+  <text x="40" y="342" font-size="14" font-weight="600" fill="#1b1f2a">1단 · 안내</text>
+  <text x="40" y="366" font-size="12" fill="#545b6e">Model이 읽고 따르기를 기대</text>
+  <text x="40" y="390" font-size="12" fill="#1b1f2a">preset · skills · instructions</text>
+  <text x="40" y="410" font-size="12" fill="#1b1f2a">team-reviewer agent</text>
+  <text x="40" y="432" font-size="12" fill="#545b6e">대부분 여기서 수렴, 가끔 샌다</text>
+
+  <rect x="334" y="314" width="290" height="132" rx="12" fill="#e3f5f2" stroke="#0f7d6e"/>
+  <text x="350" y="342" font-size="14" font-weight="600" fill="#1b1f2a">2단 · 강제</text>
+  <text x="350" y="366" font-size="12" fill="#545b6e">Script가 판정</text>
+  <text x="350" y="390" font-size="12" fill="#1b1f2a">preToolUse: 차단 · postToolUse: 알림</text>
+  <text x="350" y="410" font-size="12" fill="#1b1f2a">/team-check 12항목</text>
+  <text x="350" y="432" font-size="12" fill="#545b6e">새는 것을 잡는다</text>
+
+  <rect x="644" y="314" width="292" height="132" rx="12" fill="#fff7ed" stroke="#f5a524"/>
+  <text x="660" y="342" font-size="14" font-weight="600" fill="#1b1f2a">3단 · 조직</text>
+  <text x="660" y="366" font-size="12" fill="#545b6e">누가 무엇을 쓰는지 통제</text>
+  <text x="660" y="390" font-size="12" fill="#1b1f2a">marketplace · plugin version</text>
+  <text x="660" y="410" font-size="12" fill="#1b1f2a">enabledPlugins · enterprise policy</text>
+  <text x="660" y="432" font-size="12" fill="#545b6e">60분에서는 설명만</text>
+</svg>

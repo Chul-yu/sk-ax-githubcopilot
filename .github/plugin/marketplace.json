@@ -1,0 +1,19 @@
+{
+  "name": "ghcp-ignite-lab",
+  "owner": {
+    "name": "daeungo1"
+  },
+  "metadata": {
+    "description": "GHCP Ignite Lab: Contoso 팀이 승인한 GitHub Copilot Team Plugin 카탈로그",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "team-web-standards",
+      "description": "Contoso 팀 표준 하네스: Spec Kit preset, React + FastAPI golden path, UI kit, 12항목 Team Check, reviewer agent, guardrail hooks",
+      "version": "1.0.0",
+      "source": "./plugins/team-web-standards",
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title id="title">리허설 실측: 비싼 model 혼자 vs 경제적 model + 팀 harness</title>
+  <desc id="desc">같은 한 줄 요청과 agents.csv로 측정. Run A(Claude Opus 5.5, harness 없음)는 3분 35초, 약 0.35달러, 팀 기준 점검 5/12, Team Check 1/12. Run B(Claude Haiku 5.5, Spec Kit과 Team Plugin)는 spec, plan, tasks를 포함해 9분 22초, 약 0.02달러, 팀 기준 점검 12/12, Team Check 12/12.</desc>
+  <defs>
+    <pattern id="g-minor" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern>
+    <pattern id="g-major" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#g-minor)"/><path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.14"/></pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#101a5e" stroke-opacity="0.5" stroke-width="2.5"/></pattern>
+  </defs>
+
+  <rect width="960" height="520" rx="10" fill="#18267f"/>
+  <rect width="960" height="520" rx="10" fill="url(#g-major)"/>
+  <rect x="12" y="12" width="936" height="496" rx="4" fill="none" stroke="#a9b5ec" stroke-opacity="0.5"/>
+
+  <!-- header -->
+  <text x="36" y="50" font-family="Cascadia Code, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7fe3d4">REHEARSAL · 같은 한 줄 요청 + data/agents.csv</text>
+  <text x="36" y="84" font-size="26" font-weight="700" fill="#eef2ff">비싼 model 혼자 vs 경제적 model + 팀 harness</text>
+  <text x="36" y="110" font-size="14" fill="#a9b5ec">팀 기준 점검 12개(control tower 표준 CT1–CT6)와 Team Check 12개, 같은 평가자 · 같은 script</text>
+
+  <!-- column heads -->
+  <g font-size="13" font-weight="700">
+    <rect x="300" y="136" width="300" height="56" rx="6" fill="#101a5e" stroke="#a9b5ec" stroke-opacity="0.5"/>
+    <text x="316" y="160" fill="#eef2ff">Run A · harness 없음</text>
+    <text x="316" y="180" font-weight="400" font-size="12" fill="#a9b5ec">GPT-6.1 Sol 대역: Claude Opus 5.5 · prompt 1회</text>
+    <rect x="620" y="136" width="304" height="56" rx="6" fill="#0f2f2a" stroke="#7fe3d4"/>
+    <text x="636" y="160" fill="#7fe3d4">Run B · Spec Kit + Team Plugin</text>
+    <text x="636" y="180" font-weight="400" font-size="12" fill="#a9b5ec">MAI Code 2 대역: Haiku 5.5 · specify → implement</text>
+  </g>
+
+  <!-- rows -->
+  <g font-size="14" fill="#eef2ff">
+    <!-- row 1: team rubric -->
+    <text x="36" y="236" font-weight="700">팀 기준 점검</text>
+    <text x="36" y="254" font-size="12" fill="#a9b5ec">briefing 문장 · 판단 기준 · 도면 · 상태</text>
+    <rect x="316" y="226" width="200" height="16" rx="3" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="316" y="226" width="83" height="16" rx="3" fill="#f6b55a"/>
+    <text x="528" y="240" font-family="Cascadia Code, Consolas, monospace" font-weight="700">5/12</text>
+    <rect x="636" y="226" width="200" height="16" rx="3" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="636" y="226" width="200" height="16" rx="3" fill="#5fd394"/>
+    <text x="848" y="240" font-family="Cascadia Code, Consolas, monospace" font-weight="700" fill="#7fe3d4">12/12</text>
+
+    <!-- row 2: team check -->
+    <text x="36" y="300" font-weight="700">Team Check</text>
+    <text x="36" y="318" font-size="12" fill="#a9b5ec">팀 stack · 구조 · token · 테스트 (script)</text>
+    <rect x="316" y="290" width="200" height="16" rx="3" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="316" y="290" width="17" height="16" rx="3" fill="#ff8a7a"/>
+    <rect x="316" y="290" width="17" height="16" rx="3" fill="url(#hatch)"/>
+    <text x="528" y="304" font-family="Cascadia Code, Consolas, monospace" font-weight="700">1/12</text>
+    <rect x="636" y="290" width="200" height="16" rx="3" fill="#5fd394"/>
+    <text x="848" y="304" font-family="Cascadia Code, Consolas, monospace" font-weight="700" fill="#7fe3d4">12/12</text>
+
+    <!-- row 3: cost -->
+    <text x="36" y="364" font-weight="700">비용 (추정)</text>
+    <text x="36" y="382" font-size="12" fill="#a9b5ec">처리 tokens × 입력 단가</text>
+    <rect x="316" y="354" width="200" height="16" rx="3" fill="#8f9cff"/>
+    <text x="528" y="368" font-family="Cascadia Code, Consolas, monospace" font-weight="700">$0.35</text>
+    <rect x="636" y="354" width="200" height="16" rx="3" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="636" y="354" width="10" height="16" rx="3" fill="#3fcfbd"/>
+    <text x="848" y="368" font-family="Cascadia Code, Consolas, monospace" font-weight="700" fill="#7fe3d4">$0.02</text>
+    <text x="660" y="368" font-size="12" fill="#a9b5ec">약 1/19</text>
+
+    <!-- row 4: time -->
+    <text x="36" y="428" font-weight="700">걸린 시간</text>
+    <text x="36" y="446" font-size="12" fill="#a9b5ec">Run B는 spec · plan · tasks · 테스트 포함</text>
+    <rect x="316" y="418" width="200" height="16" rx="3" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="316" y="418" width="77" height="16" rx="3" fill="#8f9cff"/>
+    <text x="528" y="432" font-family="Cascadia Code, Consolas, monospace" font-weight="700">3:35</text>
+    <rect x="636" y="418" width="200" height="16" rx="3" fill="#3fcfbd"/>
+    <text x="848" y="432" font-family="Cascadia Code, Consolas, monospace" font-weight="700" fill="#7fe3d4">9:22</text>
+  </g>
+
+  <!-- footer / title block -->
+  <g font-family="Cascadia Code, Consolas, monospace" font-size="11" fill="#a9b5ec">
+    <line x1="36" y1="470" x2="924" y2="470" stroke="#a9b5ec" stroke-opacity="0.4"/>
+    <text x="36" y="492">Run A: 판단 숫자는 맞음. briefing 문장 · 개선 분리 · 비용 도면 · 팀 stack은 없음</text>
+    <text x="924" y="492" text-anchor="end">2026-12-10 · 1회씩 · team-web-standards 1.0.0</text>
+  </g>
+</svg>

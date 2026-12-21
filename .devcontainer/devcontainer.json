@@ -1,0 +1,36 @@
+{
+  "name": "GHCP Ignite Lab — Team Harness",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:4-24-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": { "version": "3.12" },
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
+  "hostRequirements": { "cpus": 4 },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/workspace",
+  "onCreateCommand": "bash ../.devcontainer/on-create.sh",
+  "updateContentCommand": "bash ../.devcontainer/update-content.sh",
+  "postCreateCommand": "bash ../.devcontainer/post-create.sh",
+  "containerEnv": {
+    "UV_LINK_MODE": "copy"
+  },
+  "remoteEnv": {
+    "PATH": "/home/node/.local/bin:${containerEnv:PATH}"
+  },
+  "forwardPorts": [5173, 8000],
+  "portsAttributes": {
+    "5173": { "label": "Agent Control Tower (web)", "onAutoForward": "notify" },
+    "8000": { "label": "Agent Control Tower (API)", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot-chat"],
+      "settings": {
+        "chat.plugins.enabled": true,
+        "files.exclude": { "**/node_modules": true, "**/.venv": true, "**/__pycache__": true },
+        "git.openRepositoryInParentFolders": "never",
+        "workbench.startupEditor": "none"
+      }
+    }
+  }
+}

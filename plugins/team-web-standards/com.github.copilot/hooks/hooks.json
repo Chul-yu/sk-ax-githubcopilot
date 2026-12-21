@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "SCRIPT=\"${PLUGIN_ROOT}/com.github.copilot/hooks/guard.mjs\"; if [ -f \"$SCRIPT\" ] && command -v node >/dev/null 2>&1; then node \"$SCRIPT\"; else printf '{}'; fi",
+        "powershell": "$script = if ($env:PLUGIN_ROOT) { Join-Path $env:PLUGIN_ROOT 'com.github.copilot\\hooks\\guard.mjs' } else { '' }; if ($script -and (Test-Path -LiteralPath $script) -and (Get-Command node -ErrorAction SilentlyContinue)) { node $script } else { '{}' }",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "SCRIPT=\"${PLUGIN_ROOT}/com.github.copilot/hooks/post-edit.mjs\"; if [ -f \"$SCRIPT\" ] && command -v node >/dev/null 2>&1; then node \"$SCRIPT\"; else printf '{}'; fi",
+        "powershell": "$script = if ($env:PLUGIN_ROOT) { Join-Path $env:PLUGIN_ROOT 'com.github.copilot\\hooks\\post-edit.mjs' } else { '' }; if ($script -and (Test-Path -LiteralPath $script) -and (Get-Command node -ErrorAction SilentlyContinue)) { node $script } else { '{}' }",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}

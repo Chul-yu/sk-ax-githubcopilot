@@ -1,0 +1,26 @@
+# Lab working folder (its own git repository) and parked runs
+workspace/*
+!workspace/data/
+.runs/
+
+# Lab guide site build output
+_site/
+
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local data and secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db

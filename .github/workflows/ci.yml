@@ -1,0 +1,162 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SPEC_KIT_REF: v1.4.9
+
+jobs:
+  plugin:
+    name: Plugin and lab tests (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate marketplace, plugin, and preset
+        run: python scripts/validate-marketplace.py
+      - name: Plugin self-tests (hooks, scaffold, Team Check)
+        run: node --test plugins/team-web-standards/tests/plugin.test.mjs
+      - name: Lab consistency tests
+        run: node --test scripts/tests/lab.test.mjs
+
+  site:
+    name: Lab guide site builds without broken links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build the GitHub Pages site
+        working-directory: site
+        run: |
+          npm install --no-package-lock --no-audit --no-fund
+          npm run build
+      - name: Every lab page is present
+        run: for page in index 00-setup 01-run-a 02-team-plugin 03-spec-plan-tasks 04-implement 05-verify 06-standard-change model-comparison concepts; do test -s "_site/$page.html"; done
+
+  starter:
+    name: Golden path starter builds and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Scaffold a fresh starter
+        run: node plugins/team-web-standards/skills/team-starter/scripts/scaffold.mjs "$RUNNER_TEMP/starter" --name "CI Starter"
+      - name: Install, test, build
+        working-directory: ${{ runner.temp }}/starter
+        run: |
+          npm run setup
+          npm run test:api
+          npm run test:web
+          npm run build
+
+  reference:
+    name: Reference Agent Control Tower app scores 12/12
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install, test, build
+        working-directory: reference/agent-control-tower
+        run: |
+          npm run setup
+          npm run test:api
+          npm run test:web
+          npm run build
+      - name: Team Check (strict, runs pytest and Vitest)
+        run: node plugins/team-web-standards/skills/team-check/scripts/check.mjs reference/agent-control-tower --strict
+
+  devcontainer:
+    name: Codespace devcontainer is ready for Lab 00
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the devcontainer, run lifecycle scripts, and check the lab environment
+        uses: devcontainers/ci@v0.3
+        with:
+          push: never
+          runCmd: |
+            set -e
+            pwd
+            test "$(basename "$PWD")" = "workspace"
+            ls -A
+            echo "PATH=$PATH"
+            test -x /usr/sbin/sshd
+            command -v hol uv specify copilot
+            hol doctor
+            specify --version
+            copilot --version
+
+  lab-flow:
+    name: Lab commands with Spec Kit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Install Spec Kit
+        run: uv tool install specify-cli --from "git+https://github.com/github/spec-kit.git@${SPEC_KIT_REF}"
+      - name: hol setup and doctor
+        run: |
+          node scripts/hol.mjs setup
+          node scripts/hol.mjs doctor
+      - name: Run A stand-in, then hol park
+        run: |
+          test -f workspace/data/agents.csv
+          mkdir -p workspace/web && printf '<html><body>dashboard</body></html>\n' > workspace/web/index.html
+          node scripts/hol.mjs park run-a
+          test -f .runs/run-a/web/index.html
+          test -f .runs/run-a/data/agents.csv
+          test "$(ls -A workspace | LC_ALL=C sort | tr '\n' ' ')" = ".git data "
+      - name: hol init installs Spec Kit with the team preset and the golden path
+        run: |
+          node scripts/hol.mjs init
+          grep -q "team-web-standards" workspace/.specify/memory/constitution.md
+          for step in specify plan tasks implement; do
+            grep -q "source: preset:team-web-standards" "workspace/.github/skills/speckit-$step/SKILL.md"
+          done
+          test -f workspace/.team/standard.json
+          test -f workspace/backend/app/insights.py
+          test -d workspace/frontend/node_modules
+      - name: hol checkpoint app, then compare Run A and Run B
+        run: |
+          node scripts/hol.mjs checkpoint app
+          node scripts/hol.mjs compare | tee "$RUNNER_TEMP/compare.txt"
+          grep -q "B 12/12" "$RUNNER_TEMP/compare.txt"
+      - name: Fast report excludes unexecuted tests from the score
+        run: |
+          node scripts/hol.mjs report --fast | tee "$RUNNER_TEMP/report.txt"
+          grep -q "HOL-RESULT run=B score=11/11 fail=- mode=static" "$RUNNER_TEMP/report.txt"
+          node scripts/hol.mjs tally "$RUNNER_TEMP/report.txt" | tee "$RUNNER_TEMP/tally.txt"
+          grep -q "Run B  n=1.*mode=static" "$RUNNER_TEMP/tally.txt"

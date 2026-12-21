@@ -1,0 +1,49 @@
+{
+  "name": "team-web-standards",
+  "version": "1.0.0",
+  "organization": "Contoso",
+  "ports": {
+    "web": 5173,
+    "api": 8000
+  },
+  "runtime": {
+    "node": ">=22.12.0",
+    "minimumNodeMajor": 22,
+    "preferredNodeMajor": 24,
+    "python": ">=3.12",
+    "minimumPythonMinor": 12
+  },
+  "approvedPackages": {
+    "npm": [
+      "@testing-library/dom",
+      "@testing-library/jest-dom",
+      "@testing-library/react",
+      "@testing-library/user-event",
+      "@types/node",
+      "@types/react",
+      "@types/react-dom",
+      "@vitejs/plugin-react",
+      "jsdom",
+      "react",
+      "react-dom",
+      "typescript",
+      "vite",
+      "vitest"
+    ],
+    "python": [
+      "fastapi",
+      "httpx",
+      "httpx2",
+      "pydantic",
+      "pytest",
+      "sqlalchemy",
+      "uvicorn"
+    ]
+  },
+  "teamOwnedFiles": [
+    "frontend/src/shared/styles/tokens.css",
+    "frontend/src/shared/styles/components.css",
+    "frontend/src/shared/ui/standard.ts",
+    ".team/standard.json"
+  ]
+}

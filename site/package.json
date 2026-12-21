@@ -1,0 +1,16 @@
+{
+  "name": "ghcp-ignite-lab-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static lab guide for GitHub Pages, built from labs/ and docs/",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node build.mjs --check"
+  },
+  "dependencies": {
+    "marked": "18.4.0"
+  }
+}

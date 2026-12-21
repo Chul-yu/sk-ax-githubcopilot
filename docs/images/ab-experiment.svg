@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" font-family="Segoe UI, Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+  <title id="title">같은 요구사항, 두 번의 실행</title>
+  <desc id="desc">같은 한 줄 요청과 agents.csv 하나로 Run A는 비싼 model에 요구사항만, Run B는 경제적 model에 Spec Kit과 Team Plugin을 준다. Run A는 실행마다 stack과 차트 방식이 제각각이라 Team Check 점수가 낮은 쪽에 넓게 흩어지고, Run B는 Team Stack, Dashboard 규칙, API Contract, Test-First를 바닥으로 깔아 점수가 위쪽에 모인다.</desc>
+  <rect width="960" height="460" fill="#ffffff"/>
+
+  <!-- Input -->
+  <rect x="24" y="170" width="180" height="120" rx="12" fill="#f4f5fa" stroke="#d9dce6"/>
+  <text x="114" y="202" text-anchor="middle" font-size="16" font-weight="600" fill="#1b1f2a">한 줄 요청</text>
+  <text x="114" y="224" text-anchor="middle" font-size="13" fill="#545b6e">+ data/agents.csv</text>
+  <text x="114" y="248" text-anchor="middle" font-size="13" fill="#545b6e">Agent Control Tower</text>
+  <text x="114" y="266" text-anchor="middle" font-size="13" fill="#545b6e">팀 기준은 요청에 없음</text>
+
+  <path d="M204 210 C 240 210, 240 100, 276 100" fill="none" stroke="#8a90a2" stroke-width="2"/>
+  <path d="M204 250 C 240 250, 240 360, 276 360" fill="none" stroke="#8a90a2" stroke-width="2"/>
+
+  <!-- Run A -->
+  <rect x="276" y="44" width="300" height="112" rx="12" fill="#fff7ed" stroke="#f5a524"/>
+  <text x="296" y="74" font-size="16" font-weight="600" fill="#1b1f2a">Run A · 비싼 model, harness 없음</text>
+  <text x="296" y="100" font-size="13" fill="#545b6e">GPT-6.1 Sol에 요구사항과 data만 전달</text>
+  <text x="296" y="122" font-size="13" fill="#545b6e">stack · 차트 방식 · 화면 구성을</text>
+  <text x="296" y="142" font-size="13" fill="#545b6e">매번 스스로 결정</text>
+
+  <!-- Run B -->
+  <rect x="276" y="304" width="300" height="112" rx="12" fill="#e8eafc" stroke="#2f3fb8"/>
+  <text x="296" y="334" font-size="16" font-weight="600" fill="#1b1f2a">Run B · 경제적 model + harness</text>
+  <text x="296" y="360" font-size="13" fill="#545b6e">MAI Code 2 / Copilot Fusion High</text>
+  <text x="296" y="382" font-size="13" fill="#545b6e">+ Spec Kit (specify → implement)</text>
+  <text x="296" y="402" font-size="13" fill="#545b6e">+ 팀 preset · skill · hook · Team Check</text>
+
+  <path d="M576 100 L 608 100" stroke="#8a90a2" stroke-width="2"/>
+  <path d="M576 360 L 608 360" stroke="#8a90a2" stroke-width="2"/>
+
+  <!-- Run A outputs: a different stack every run -->
+  <g font-size="11.5" fill="#1b1f2a">
+    <rect x="608" y="44" width="100" height="50" rx="8" fill="#ffffff" stroke="#d9dce6"/>
+    <text x="658" y="65" text-anchor="middle">Express</text>
+    <text x="658" y="83" text-anchor="middle" fill="#545b6e">Chart.js</text>
+    <rect x="716" y="44" width="100" height="50" rx="8" fill="#ffffff" stroke="#d9dce6"/>
+    <text x="766" y="65" text-anchor="middle">Next.js</text>
+    <text x="766" y="83" text-anchor="middle" fill="#545b6e">Recharts</text>
+    <rect x="608" y="104" width="100" height="50" rx="8" fill="#ffffff" stroke="#d9dce6"/>
+    <text x="658" y="125" text-anchor="middle">Flask</text>
+    <text x="658" y="143" text-anchor="middle" fill="#545b6e">pandas</text>
+    <rect x="716" y="104" width="100" height="50" rx="8" fill="#ffffff" stroke="#d9dce6"/>
+    <text x="766" y="125" text-anchor="middle">단일 HTML</text>
+    <text x="766" y="143" text-anchor="middle" fill="#545b6e">D3</text>
+  </g>
+
+  <!-- Run A distribution: spread out low -->
+  <rect x="828" y="40" width="114" height="120" rx="12" fill="#fdecea" stroke="#b42318"/>
+  <text x="885" y="62" text-anchor="middle" font-size="11" font-weight="600" fill="#b42318">Team Check 분포</text>
+  <text x="885" y="78" text-anchor="middle" font-size="11" fill="#b42318">넓게 흩어짐</text>
+  <g fill="#b42318">
+    <rect x="842" y="122" width="7" height="18"/>
+    <rect x="849.5" y="104" width="7" height="36"/>
+    <rect x="857" y="96" width="7" height="44"/>
+    <rect x="864.5" y="110" width="7" height="30"/>
+    <rect x="872" y="124" width="7" height="16"/>
+    <rect x="879.5" y="130" width="7" height="10"/>
+    <rect x="887" y="136" width="7" height="4"/>
+  </g>
+  <line x1="840" y1="140" x2="932" y2="140" stroke="#b42318" stroke-opacity="0.5"/>
+  <text x="840" y="153" font-size="10" fill="#b42318">0</text>
+  <text x="932" y="153" font-size="10" fill="#b42318" text-anchor="end">12</text>
+
+  <!-- Run B outputs: team floor -->
+  <g fill="#ffffff" text-anchor="middle">
+    <rect x="608" y="304" width="100" height="50" rx="8" fill="#2f3fb8"/>
+    <text x="658" y="325" font-size="12" font-weight="600">Team Stack</text>
+    <text x="658" y="343" font-size="11">React · FastAPI</text>
+    <rect x="716" y="304" width="100" height="50" rx="8" fill="#2f3fb8"/>
+    <text x="766" y="325" font-size="12" font-weight="600">Control Tower</text>
+    <text x="766" y="343" font-size="11">T1–T8 · briefing</text>
+    <rect x="608" y="364" width="100" height="50" rx="8" fill="#2f3fb8"/>
+    <text x="658" y="385" font-size="12" font-weight="600">API Contract</text>
+    <text x="658" y="403" font-size="11">error envelope</text>
+    <rect x="716" y="364" width="100" height="50" rx="8" fill="#2f3fb8"/>
+    <text x="766" y="385" font-size="12" font-weight="600">Test-First</text>
+    <text x="766" y="403" font-size="11">pytest · Vitest</text>
+  </g>
+
+  <!-- Run B distribution: clustered high -->
+  <rect x="828" y="300" width="114" height="120" rx="12" fill="#e7f6ec" stroke="#127a3e"/>
+  <text x="885" y="322" text-anchor="middle" font-size="11" font-weight="600" fill="#127a3e">Team Check 분포</text>
+  <text x="885" y="338" text-anchor="middle" font-size="11" fill="#127a3e">위쪽에 모임</text>
+  <g fill="#127a3e">
+    <rect x="902" y="390" width="7" height="10"/>
+    <rect x="909.5" y="374" width="7" height="26"/>
+    <rect x="917" y="358" width="7" height="42"/>
+    <rect x="924.5" y="364" width="7" height="36"/>
+  </g>
+  <line x1="840" y1="400" x2="932" y2="400" stroke="#127a3e" stroke-opacity="0.5"/>
+  <text x="840" y="413" font-size="10" fill="#127a3e">0</text>
+  <text x="932" y="413" font-size="10" fill="#127a3e" text-anchor="end">12</text>
+
+  <text x="480" y="236" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1f2a">비싼 model 혼자 vs 경제적 model + 팀 harness</text>
+  <text x="480" y="444" text-anchor="middle" font-size="12" fill="#545b6e">분포는 개념도입니다. 반 전체의 실제 분포는 Lab 05에서 hol tally로 함께 봅니다.</text>
+</svg>

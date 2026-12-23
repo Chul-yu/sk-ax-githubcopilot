@@ -11,7 +11,14 @@ description: Run B에서 Copilot Fusion High와 Team Plugin을 준비합니다.
 먼저 [Lab 01에서 Run A를 보관](01-run-a.md#3-run-a-보관)했는지 확인합니다. Run A의 `package.json`이
 남아 있으면 팀 starter와 충돌하므로 `hol init`을 실행하기 전에 보관합니다.
 
-**입력할 곳: Terminal · `workspace`.** 아래 명령을 한 줄씩 실행합니다. 앞 명령이 성공한 뒤 다음 줄로 넘어갑니다.
+**입력할 곳: Terminal · `workspace`.** Lab 01에서 `hol park run-a`를 실행한 터미널이
+`workspace`에 있다면 그대로 사용합니다. 새 터미널을 열려면 아래 화면처럼 **Terminal** 탭 오른쪽 위의 **`+`**를 누릅니다.
+`pwd`가 저장소 루트를 가리키면 `cd workspace`를 한 번만 입력합니다.
+`pwd`가 `/workspace`로 끝나면 이동하지 않고 바로 진행합니다.
+
+![Codespaces Terminal에서 빨간 상자의 더하기 버튼으로 새 터미널을 열고, 저장소 루트에서 cd workspace를 입력하는 예시](../docs/images/codespace-team-plugin-new-terminal.png)
+
+아래 명령을 한 줄씩 실행합니다. 앞 명령이 성공한 뒤 다음 줄로 넘어갑니다.
 아래 주소는 실습 저장소와 별도로 운영하는 기존 공개 플러그인 배포처입니다.
 진행자가 별도 배포처를 안내한 경우에만 첫 줄의 주소를 바꿉니다.
 

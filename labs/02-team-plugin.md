@@ -12,7 +12,7 @@ description: Run B에서 Copilot Fusion High와 Team Plugin을 준비합니다.
 남아 있으면 팀 starter와 충돌하므로 `hol init`을 실행하기 전에 보관합니다.
 
 **입력할 곳: Terminal · `workspace`.** Lab 01에서 `hol park run-a`를 실행한 터미널이
-`workspace`에 있다면 그대로 사용합니다. 새 터미널을 열려면 아래 화면처럼 **Terminal** 탭 오른쪽 위의 **`+`**를 누릅니다.
+`workspace`에 있다면 그대로 사용합니다. 새 터미널을 열려면 아래 화면처럼 **Terminal** 탭 오른쪽 위의 `+`를 누릅니다.
 `pwd`가 저장소 루트를 가리키면 `cd workspace`를 한 번만 입력합니다.
 `pwd`가 `/workspace`로 끝나면 이동하지 않고 바로 진행합니다.
 

@@ -174,6 +174,10 @@ docs/                         concepts, 그림
 * [표준 변경 시연](facilitator/standard-change-demo.md)
 * [Troubleshooting](facilitator/troubleshooting.md)
 
+## 아키텍처 및 기술 스택
+
+* [저장소 아키텍처 및 Agent Control Tower 기술 스택](docs/architecture-and-tech-stack.md)
+
 ## 검증
 
 | 목적 | 명령 |

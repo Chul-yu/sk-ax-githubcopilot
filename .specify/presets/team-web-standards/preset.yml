@@ -1,0 +1,50 @@
+schema_version: "1.0"
+
+preset:
+  id: "team-web-standards"
+  name: "Contoso team-web-standards"
+  version: "1.0.0"
+  description: "Places the Contoso team constitution and replaces specify, plan, tasks, and implement with short team versions"
+  author: "Contoso Web Platform Team (sample)"
+  repository: "https://github.com/daeungo1/msft-ghcp-ignite-lab"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=1.4.0"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-template.md"
+      description: "Ratified Contoso team constitution (team-web-standards 1.0.0)"
+      strategy: "replace"
+
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/speckit.specify.md"
+      description: "Team specify: a short, testable spec.md"
+      replaces: "speckit.specify"
+
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/speckit.plan.md"
+      description: "Team plan: team stack fixed, domain design and builders only"
+      replaces: "speckit.plan"
+
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/speckit.tasks.md"
+      description: "Team tasks: golden path, tests first, gates last, at most 12 tasks"
+      replaces: "speckit.tasks"
+
+    - type: "command"
+      name: "speckit.implement"
+      file: "commands/speckit.implement.md"
+      description: "Team implement: run tasks.md with the team starter and gates"
+      replaces: "speckit.implement"
+
+tags:
+  - "governance"
+  - "team-standard"
+  - "web"

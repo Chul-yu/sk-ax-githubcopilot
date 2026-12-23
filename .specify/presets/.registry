@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "team-web-standards": {
+      "version": "1.0.0",
+      "source": "local",
+      "manifest_hash": "sha256:14da6fa4c66e949006a746701be417fa173a7d133869c193081f3730e459c626",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": {
+        "copilot": [
+          "speckit-specify",
+          "speckit-plan",
+          "speckit-tasks",
+          "speckit-implement"
+        ]
+      },
+      "installed_at": "2026-12-23T06:40:00.267835+00:00"
+    }
+  }
+}

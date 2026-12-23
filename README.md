@@ -177,6 +177,7 @@ docs/                         concepts, 그림
 ## 아키텍처 및 기술 스택
 
 * [저장소 아키텍처 및 Agent Control Tower 기술 스택](docs/architecture-and-tech-stack.md)
+* [소스 구조 분석](docs/source-structure-analysis.md)
 
 ## 검증
 
